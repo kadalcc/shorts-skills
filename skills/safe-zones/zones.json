@@ -1,0 +1,41 @@
+{
+  "frame": { "width": 1080, "height": 1920 },
+  "note": "Margins in pixels on a 1080 x 1920 frame: how far from each edge the platform's own buttons, names and captions reach. Keep words, faces and logos inside them.",
+  "platforms": {
+    "youtube-shorts": {
+      "label": "YouTube Shorts",
+      "top": 288, "bottom": 672, "left": 48, "right": 192,
+      "source": "Google Ads Help, 'Use square and vertical video to engage mobile customers', section 'Safe zones for vertical video ads on YouTube', the 1080x1920 diagram. https://support.google.com/google-ads/answer/9128498 (read 27 Nov 2026)"
+    },
+    "instagram-reels": {
+      "label": "Instagram Reels",
+      "top": 269, "bottom": 672, "left": 65, "right": 65,
+      "source": "Meta Ads Guide, Instagram Reels video: 'Consider leaving at least 14% of the top, 35% of the bottom, and 6% on each side of your asset free from text, logos, or other important creative elements.' https://www.facebook.com/business/ads-guide/update/video/instagram-reels (read 27 Nov 2026). 14%, 35% and 6% of 1080 x 1920, rounded."
+    },
+    "tiktok": {
+      "label": "TikTok",
+      "top": 240, "bottom": 660, "left": 120, "right": 120,
+      "cutouts": [
+        { "what": "profile picture, like, comment, save and share buttons", "x": 780, "y": 840, "w": 180, "h": 420 }
+      ],
+      "source": "TikTok publishes its in-feed safe zone as downloadable files on its ads help pages (https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads), which we could not open from our network. These numbers are Socialync's reading of TikTok's file, with the button column's width measured by Socialync: https://www.socialync.io/tools/safe-zones/tiktok (a vendor page, read 27 Nov 2026). TikTok says the safe zone shrinks as your caption gets longer."
+    },
+    "all-three": {
+      "label": "Shorts, Reels and TikTok at once",
+      "top": 288, "bottom": 672, "left": 120, "right": 192,
+      "cutouts": [
+        { "what": "TikTok's button column", "x": 780, "y": 840, "w": 108, "h": 408 }
+      ],
+      "source": "The strictest of the three on each side, plus the part of TikTok's button column that falls inside that box."
+    }
+  },
+  "covers": {
+    "label": "Cover crops",
+    "crops": [
+      { "what": "YouTube Shorts tab on desktop, 2:3", "y0": 150, "y1": 1770, "source": "Kadal's measurement, 16 Nov 2026: 720 of 752 Shorts-tab tiles from 17 channels were served at 405 x 608; matching pixels on 10 Shorts put the cut at 149 to 150 px top and bottom." },
+      { "what": "Instagram profile grid, 3:4", "y0": 240, "y1": 1680, "source": "Planoly, 'Instagram Vertical Grid: Guide to New Format' (early 2025): the grid shows posts at 3:4, 1013 x 1350. https://planoly.com/blog/guide-to-instagrams-new-vertical-grid (read 27 Nov 2026)" },
+      { "what": "Instagram feed, 4:5", "y0": 285, "y1": 1635, "source": "Same Planoly page: in the feed a Reel shows at 1080 x 1350 (4:5)." }
+    ],
+    "core": { "x0": 90, "y0": 320, "x1": 990, "y1": 1240, "what": "Kadal's cover core: inside all three crops and clear of the feed's buttons and caption when the cover is also frame one. The 90 px side margins are our own choice." }
+  }
+}
